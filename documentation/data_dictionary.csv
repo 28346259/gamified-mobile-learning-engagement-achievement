@@ -1,0 +1,174 @@
+file,column,definition
+class_descriptives.csv,sample,"Analysis sample or sensitivity specification; strict = primary exact Turkish-character linkage, legacy = earlier eligibility, relaxed = diacritic-folded linkage."
+class_descriptives.csv,section,Archived class code; four intact classes.
+class_descriptives.csv,group,Instructional condition: gamified or comparison.
+class_descriptives.csv,n_behaviour,Number of students for indicated subgroup or condition.
+class_descriptives.csv,CAR_all,Mean participation proportion (0–1) for indicated subgroup.
+class_descriptives.csv,IAPR_all,Mean participation proportion (0–1) for indicated subgroup.
+class_descriptives.csv,overall_all,Mean participation proportion (0–1) for indicated subgroup.
+class_descriptives.csv,n_achievement,Number of students for indicated subgroup or condition.
+class_descriptives.csv,CAR_matched,Mean participation proportion (0–1) for indicated subgroup.
+class_descriptives.csv,IAPR_matched,Mean participation proportion (0–1) for indicated subgroup.
+class_descriptives.csv,overall_matched,Mean participation proportion (0–1) for indicated subgroup.
+class_descriptives.csv,pre_mean,"Mean or sample standard deviation for indicated score; achievement 0–100, motivation 1–5."
+class_descriptives.csv,pre_sd,"Mean or sample standard deviation for indicated score; achievement 0–100, motivation 1–5."
+class_descriptives.csv,post_mean,"Mean or sample standard deviation for indicated score; achievement 0–100, motivation 1–5."
+class_descriptives.csv,post_sd,"Mean or sample standard deviation for indicated score; achievement 0–100, motivation 1–5."
+class_descriptives.csv,gain_mean,"Mean or sample standard deviation for indicated score; achievement 0–100, motivation 1–5."
+class_descriptives.csv,gain_sd,"Mean or sample standard deviation for indicated score; achievement 0–100, motivation 1–5."
+descriptives.csv,sample,"Analysis sample or sensitivity specification; strict = primary exact Turkish-character linkage, legacy = earlier eligibility, relaxed = diacritic-folded linkage."
+descriptives.csv,outcome,Outcome. See associated method and output description.
+descriptives.csv,group,Instructional condition: gamified or comparison.
+descriptives.csv,n,Number of students in the analysis.
+descriptives.csv,pre_mean,"Mean or sample standard deviation for indicated score; achievement 0–100, motivation 1–5."
+descriptives.csv,pre_sd,"Mean or sample standard deviation for indicated score; achievement 0–100, motivation 1–5."
+descriptives.csv,post_mean,"Mean or sample standard deviation for indicated score; achievement 0–100, motivation 1–5."
+descriptives.csv,post_sd,"Mean or sample standard deviation for indicated score; achievement 0–100, motivation 1–5."
+descriptives.csv,gain_mean,"Mean or sample standard deviation for indicated score; achievement 0–100, motivation 1–5."
+descriptives.csv,gain_sd,"Mean or sample standard deviation for indicated score; achievement 0–100, motivation 1–5."
+descriptives.csv,CAR,Content access rate (0–1).
+descriptives.csv,IAPR,Individual activity participation rate (0–1).
+descriptives.csv,overall,Overall participation rate (0–1).
+gee_primary_coefficients.csv,term,"Regression term; G = 1 gamified, 0 comparison."
+gee_primary_coefficients.csv,B,Unstandardised coefficient (log odds for GEE).
+gee_primary_coefficients.csv,SE,Standard error.
+gee_primary_coefficients.csv,p,Unadjusted p-value.
+gee_primary_coefficients.csv,CI_low,Lower nominal 95% confidence limit.
+gee_primary_coefficients.csv,CI_high,Upper nominal 95% confidence limit.
+item_diagnostics.csv,sample,"Analysis sample or sensitivity specification; strict = primary exact Turkish-character linkage, legacy = earlier eligibility, relaxed = diacritic-folded linkage."
+item_diagnostics.csv,measure,"Measure code: Bpre/Bpost achievement; Mpre/Mpost motivation, optionally subscale."
+item_diagnostics.csv,item,One-based item position; not necessarily equivalent across occasions.
+item_diagnostics.csv,n,Number of students in the analysis.
+item_diagnostics.csv,proportion_correct,Proportion correct. See associated method and output description.
+item_diagnostics.csv,corrected_item_total,Corrected item total. See associated method and output description.
+item_diagnostics.csv,alpha_if_deleted,Alpha if deleted. See associated method and output description.
+leave_one_class_out.csv,sample,"Analysis sample or sensitivity specification; strict = primary exact Turkish-character linkage, legacy = earlier eligibility, relaxed = diacritic-folded linkage."
+leave_one_class_out.csv,excluded_section,Excluded section. See associated method and output description.
+leave_one_class_out.csv,n,Number of students in the analysis.
+leave_one_class_out.csv,B,Unstandardised coefficient (log odds for GEE).
+leave_one_class_out.csv,note,Note. See associated method and output description.
+measurement_error_sensitivity.csv,sample,"Analysis sample or sensitivity specification; strict = primary exact Turkish-character linkage, legacy = earlier eligibility, relaxed = diacritic-folded linkage."
+measurement_error_sensitivity.csv,scheme,Scheme. See associated method and output description.
+measurement_error_sensitivity.csv,n,Number of students in the analysis.
+measurement_error_sensitivity.csv,assumed_reliability,Assumed reliability. See associated method and output description.
+measurement_error_sensitivity.csv,B_condition,B condition. See associated method and output description.
+measurement_error_sensitivity.csv,corrected_baseline_slope,Corrected baseline slope. See associated method and output description.
+measurement_error_sensitivity.csv,bootstrap_CI_low,Conditional student bootstrap result for indicated reliability assumption.
+measurement_error_sensitivity.csv,bootstrap_CI_high,Conditional student bootstrap result for indicated reliability assumption.
+measurement_error_sensitivity.csv,bootstrap_valid,Conditional student bootstrap result for indicated reliability assumption.
+measurement_error_sensitivity.csv,bootstrap_n,Conditional student bootstrap result for indicated reliability assumption.
+measurement_error_sensitivity.csv,interpretation,Interpretation. See associated method and output description.
+model_coefficients.csv,sample,"Analysis sample or sensitivity specification; strict = primary exact Turkish-character linkage, legacy = earlier eligibility, relaxed = diacritic-folded linkage."
+model_coefficients.csv,model,Statistical model or sensitivity test label.
+model_coefficients.csv,n,Number of students in the analysis.
+model_coefficients.csv,term,"Regression term; G = 1 gamified, 0 comparison."
+model_coefficients.csv,B,Unstandardised coefficient (log odds for GEE).
+model_coefficients.csv,SE,Standard error.
+model_coefficients.csv,CI_low,Lower nominal 95% confidence limit.
+model_coefficients.csv,CI_high,Upper nominal 95% confidence limit.
+model_coefficients.csv,p,Unadjusted p-value.
+model_coefficients.csv,t,T. See associated method and output description.
+model_coefficients.csv,df,Residual or denominator degrees of freedom.
+model_coefficients.csv,R2,Coefficient of determination.
+model_coefficients.csv,adjusted_R2,Adjusted coefficient of determination.
+participation_weekly.csv,group,Instructional condition: gamified or comparison.
+participation_weekly.csv,week,Asynchronous instructional week (1–4).
+participation_weekly.csv,item_type,topic = content access; individual_activity = individual activity.
+participation_weekly.csv,sum,Positive participation records.
+participation_weekly.csv,count,Available participation opportunities.
+participation_weekly.csv,mean,Proportion positive (0–1).
+posttest_item_sensitivity.csv,sample,"Analysis sample or sensitivity specification; strict = primary exact Turkish-character linkage, legacy = earlier eligibility, relaxed = diacritic-folded linkage."
+posttest_item_sensitivity.csv,rule,Rule. See associated method and output description.
+posttest_item_sensitivity.csv,n,Number of students in the analysis.
+posttest_item_sensitivity.csv,deleted_items,Deleted items. See associated method and output description.
+posttest_item_sensitivity.csv,k,K. See associated method and output description.
+posttest_item_sensitivity.csv,KR20,Kr20. See associated method and output description.
+posttest_item_sensitivity.csv,adjusted_G,Baseline-adjusted mean for indicated condition.
+posttest_item_sensitivity.csv,adjusted_C,Baseline-adjusted mean for indicated condition.
+posttest_item_sensitivity.csv,B,Unstandardised coefficient (log odds for GEE).
+posttest_item_sensitivity.csv,SE,Standard error.
+posttest_item_sensitivity.csv,CI_low,Lower nominal 95% confidence limit.
+posttest_item_sensitivity.csv,CI_high,Upper nominal 95% confidence limit.
+posttest_item_sensitivity.csv,p,Unadjusted p-value.
+posttest_item_sensitivity.csv,t,T. See associated method and output description.
+posttest_item_sensitivity.csv,df,Residual or denominator degrees of freedom.
+posttest_item_sensitivity.csv,R2,Coefficient of determination.
+posttest_item_sensitivity.csv,adjusted_R2,Adjusted coefficient of determination.
+primary_models.csv,sample,"Analysis sample or sensitivity specification; strict = primary exact Turkish-character linkage, legacy = earlier eligibility, relaxed = diacritic-folded linkage."
+primary_models.csv,model,Statistical model or sensitivity test label.
+primary_models.csv,n,Number of students in the analysis.
+primary_models.csv,n_G,Number of students for indicated subgroup or condition.
+primary_models.csv,n_C,Number of students for indicated subgroup or condition.
+primary_models.csv,adjusted_G,Baseline-adjusted mean for indicated condition.
+primary_models.csv,adjusted_C,Baseline-adjusted mean for indicated condition.
+primary_models.csv,B,Unstandardised coefficient (log odds for GEE).
+primary_models.csv,SE,Standard error.
+primary_models.csv,CI_low,Lower nominal 95% confidence limit.
+primary_models.csv,CI_high,Upper nominal 95% confidence limit.
+primary_models.csv,p,Unadjusted p-value.
+primary_models.csv,t,T. See associated method and output description.
+primary_models.csv,df,Residual or denominator degrees of freedom.
+primary_models.csv,R2,Coefficient of determination.
+primary_models.csv,adjusted_R2,Adjusted coefficient of determination.
+primary_models.csv,holm_p,Holm-adjusted p-value for the four designated primary tests.
+primary_models.csv,F,Joint robust F statistic.
+primary_models.csv,df_num,Numerator degrees of freedom.
+primary_models.csv,delta_R2,"Increment in R-squared, expanded minus reference model."
+primary_models.csv,corr_CAR_IAPR,Corr car iapr. See associated method and output description.
+primary_models.csv,contrast_B,CAR minus IAPR coefficient contrast statistic.
+primary_models.csv,contrast_CI_low,CAR minus IAPR coefficient contrast statistic.
+primary_models.csv,contrast_CI_high,CAR minus IAPR coefficient contrast statistic.
+primary_models.csv,contrast_p,CAR minus IAPR coefficient contrast statistic.
+primary_models.csv,Wald,Wald chi-square statistic.
+qualitative_Q6_Q8_counts.csv,points_affirmative,1 = affirmative experienced point motivation; 0 = no affirmative account.
+qualitative_Q6_Q8_counts.csv,learning_nonaffirmative,Number not reporting affirmative learning benefit.
+qualitative_Q6_Q8_counts.csv,learning_affirmative,Number reporting affirmative or conditional learning benefit.
+qualitative_codebook.csv,Code,Code. See associated method and output description.
+qualitative_codebook.csv,Include,Include. See associated method and output description.
+qualitative_codebook.csv,Exclude,Exclude. See associated method and output description.
+reliability.csv,sample,"Analysis sample or sensitivity specification; strict = primary exact Turkish-character linkage, legacy = earlier eligibility, relaxed = diacritic-folded linkage."
+reliability.csv,measure,"Measure code: Bpre/Bpost achievement; Mpre/Mpost motivation, optionally subscale."
+reliability.csv,n,Number of students in the analysis.
+reliability.csv,k,K. See associated method and output description.
+reliability.csv,alpha_KR20,"Internal consistency: KR-20 for achievement, alpha for motivation."
+sample_counts.csv,group,Instructional condition: gamified or comparison.
+sample_counts.csv,A_legacy,"Student count: achievement, motivation or common sample, respectively, for indicated linkage rule."
+sample_counts.csv,A_strict,"Student count: achievement, motivation or common sample, respectively, for indicated linkage rule."
+sample_counts.csv,A_relaxed,"Student count: achievement, motivation or common sample, respectively, for indicated linkage rule."
+sample_counts.csv,M_legacy,"Student count: achievement, motivation or common sample, respectively, for indicated linkage rule."
+sample_counts.csv,M_strict,"Student count: achievement, motivation or common sample, respectively, for indicated linkage rule."
+sample_counts.csv,M_relaxed,"Student count: achievement, motivation or common sample, respectively, for indicated linkage rule."
+sample_counts.csv,J_legacy,"Student count: achievement, motivation or common sample, respectively, for indicated linkage rule."
+sample_counts.csv,J_strict,"Student count: achievement, motivation or common sample, respectively, for indicated linkage rule."
+sample_counts.csv,J_relaxed,"Student count: achievement, motivation or common sample, respectively, for indicated linkage rule."
+sample_selection_descriptives.csv,sample,"Analysis sample or sensitivity specification; strict = primary exact Turkish-character linkage, legacy = earlier eligibility, relaxed = diacritic-folded linkage."
+sample_selection_descriptives.csv,group,Instructional condition: gamified or comparison.
+sample_selection_descriptives.csv,matched_achievement,Matched achievement. See associated method and output description.
+sample_selection_descriptives.csv,n,Number of students in the analysis.
+sample_selection_descriptives.csv,CAR,Content access rate (0–1).
+sample_selection_descriptives.csv,IAPR,Individual activity participation rate (0–1).
+sample_selection_descriptives.csv,overall,Overall participation rate (0–1).
+sensitivity.csv,sample,"Analysis sample or sensitivity specification; strict = primary exact Turkish-character linkage, legacy = earlier eligibility, relaxed = diacritic-folded linkage."
+sensitivity.csv,model,Statistical model or sensitivity test label.
+sensitivity.csv,n,Number of students in the analysis.
+sensitivity.csv,B,Unstandardised coefficient (log odds for GEE).
+sensitivity.csv,SE,Standard error.
+sensitivity.csv,CI_low,Lower nominal 95% confidence limit.
+sensitivity.csv,CI_high,Upper nominal 95% confidence limit.
+sensitivity.csv,p,Unadjusted p-value.
+sensitivity.csv,week_p,Week p. See associated method and output description.
+sensitivity.csv,t,T. See associated method and output description.
+sensitivity.csv,df,Residual or denominator degrees of freedom.
+sensitivity.csv,R2,Coefficient of determination.
+sensitivity.csv,adjusted_R2,Adjusted coefficient of determination.
+sensitivity.csv,F,Joint robust F statistic.
+sensitivity.csv,range_low,Range low. See associated method and output description.
+sensitivity.csv,range_high,Range high. See associated method and output description.
+source_audit.csv,source,Source. See associated method and output description.
+source_audit.csv,raw_rows,Raw rows. See associated method and output description.
+source_audit.csv,duplicate_rows,Duplicate rows. See associated method and output description.
+source_audit.csv,unique_rows,Unique rows. See associated method and output description.
+source_audit.csv,strict_roster_matches,Strict roster matches. See associated method and output description.
+source_audit.csv,relaxed_roster_matches,Relaxed roster matches. See associated method and output description.
+source_audit.csv,same_condition_section_difference,Same condition section difference. See associated method and output description.
+source_audit.csv,unmatched_unique_rows,Unmatched unique rows. See associated method and output description.
