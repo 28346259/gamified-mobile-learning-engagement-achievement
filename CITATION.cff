@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them using the metadata below, together with the associated article."
+title: "Beyond Participation: Examining the Engagement–Achievement Gap in Gamified Mobile Learning — Aggregate Results and Analysis Code"
+type: dataset
+version: 1.0.0
+authors:
+  - family-names: "Aydın"
+    given-names: "Doğan"
+    orcid: "https://orcid.org/0000-0001-6241-8187"
+    affiliation: "Istanbul University-Cerrahpaşa"
+repository-code: "https://github.com/USERNAME/gamified-mobile-learning-engagement-achievement"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - gamification
+  - behavioural engagement
+  - learning analytics
+  - mixed methods
+  - academic achievement
+abstract: "Aggregate statistical results, qualitative codebook and analysis code for a retrospective mixed-methods reanalysis of recorded participation, academic achievement and student experiences in a gamified mobile learning course. Participant-level data are not included."

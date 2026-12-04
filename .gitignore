@@ -1,0 +1,9 @@
+restricted/
+private/
+recomputed/
+__pycache__/
+*.sav
+*.xlsx
+!Research_Data_Aggregate_Results.xlsx
+*RESEARCHER_ONLY*
+.env

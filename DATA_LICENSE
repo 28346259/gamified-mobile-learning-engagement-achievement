@@ -1,0 +1,18 @@
+Data and documentation licence
+
+Copyright (c) 2026 Doğan Aydın
+
+The aggregate data files (data/ and Research_Data_Aggregate_Results.xlsx) and
+the documentation (README.md and documentation/) are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt this material for any purpose, provided that
+you give appropriate credit, provide a link to the licence, and indicate if
+changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The code in analysis/ is licensed separately under the MIT License (see LICENSE).
+
+This licence covers only the aggregate results released in this repository.
+Participant-level records are not included and are not covered by this licence.
