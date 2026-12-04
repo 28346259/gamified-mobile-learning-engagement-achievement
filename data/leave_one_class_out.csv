@@ -1,0 +1,13 @@
+sample,excluded_section,n,B,note
+legacy,2,57,-6.470340241,Descriptive influence check only; no class-level inference.
+legacy,3,52,-8.37712948,Descriptive influence check only; no class-level inference.
+legacy,4,54,-8.774018102,Descriptive influence check only; no class-level inference.
+legacy,5,56,-6.096431999,Descriptive influence check only; no class-level inference.
+strict,2,58,-7.021581199,Descriptive influence check only; no class-level inference.
+strict,3,56,-8.341304517,Descriptive influence check only; no class-level inference.
+strict,4,57,-8.585651614,Descriptive influence check only; no class-level inference.
+strict,5,60,-6.900002162,Descriptive influence check only; no class-level inference.
+relaxed,2,58,-7.021581199,Descriptive influence check only; no class-level inference.
+relaxed,3,57,-6.755495625,Descriptive influence check only; no class-level inference.
+relaxed,4,58,-7.540830388,Descriptive influence check only; no class-level inference.
+relaxed,5,61,-6.118221125,Descriptive influence check only; no class-level inference.

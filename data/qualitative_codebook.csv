@@ -1,0 +1,13 @@
+Code,Include,Exclude
+P+,"Points, grades, rewards, progression incentives",Visual preference alone
+P−,Rewards not motivating; insufficient points,Technical problems unrelated to rewards
+L+,"Feedback, research, repetition, reinforcement, instructional materials",Points alone
+L−,"Insufficient instructional support, interaction or explanation",Platform access alone
+U+,Ease of access or use,Preference for content alone
+U−,"Language, interface, familiarisation, device, access or feature comprehension difficulties",Time preference alone
+S+,Flexible access or structured progression,Reward incentive alone
+S−,"Procrastination, loss of discipline, restrictive progression or timing",Technical problems alone
+G+,Cooperation or group activity support,General competition
+G−,"Group dependency, coordination, loss of shared task or reward",Individual time problems
+E+,"Positive interest, design or learning experience",Access information alone
+E−,"Negative or limited interest, design, preference or learning experience",Missing response

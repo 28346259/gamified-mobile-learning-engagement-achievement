@@ -1,0 +1,15 @@
+sample,measure,n,k,alpha_KR20
+strict,Bpre,77,40,0.7115862637
+strict,Bpost,77,40,0.5624118452
+strict,Mpre,80,29,0.9635518591
+strict,Mpre_self_efficacy,80,4,0.8475127848
+strict,Mpre_value,80,5,0.9110992488
+strict,Mpre_active_strategies,80,8,0.9134932137
+strict,Mpre_environment,80,6,0.9326891076
+strict,Mpre_goal_orientation,80,6,0.9304861491
+strict,Mpost,80,29,0.9639469115
+strict,Mpost_self_efficacy,80,4,0.8605119356
+strict,Mpost_value,80,5,0.9009563205
+strict,Mpost_active_strategies,80,8,0.881331104
+strict,Mpost_environment,80,6,0.9098534702
+strict,Mpost_goal_orientation,80,6,0.9148634985

@@ -1,0 +1,5 @@
+sample,group,matched_achievement,n,CAR,IAPR,overall
+strict,comparison,False,15,0.2727272727,0.25,0.2666666667
+strict,comparison,True,40,0.4386363636,0.45,0.4416666667
+strict,gamified,False,15,0.496969697,0.4,0.4711111111
+strict,gamified,True,37,0.7960687961,0.6418918919,0.754954955

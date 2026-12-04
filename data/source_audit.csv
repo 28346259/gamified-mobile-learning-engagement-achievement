@@ -1,0 +1,5 @@
+source,raw_rows,duplicate_rows,unique_rows,strict_roster_matches,relaxed_roster_matches,same_condition_section_difference,unmatched_unique_rows
+Bpre,83,2,81,79,79,5,2
+Bpost,96,0,96,94,96,0,0
+Mpre,85,0,85,84,84,0,1
+Mpost,89,0,89,89,89,0,0
